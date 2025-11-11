@@ -1,0 +1,19 @@
+body {
+    font-family: Arial;
+    text-align: center;
+}
+
+.gallery-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.item img {
+    width: 200px;
+    border-radius: 8px;
+}
+
+.nav {
+    margin-bottom: 20px;
+}

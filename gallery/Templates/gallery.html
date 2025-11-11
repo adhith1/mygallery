@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Gallery</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+
+<h1>My Image Gallery</h1>
+
+<div class="nav">
+  <a href="{% url 'gallery' %}">Gallery</a> | 
+  <a href="{% url 'contact' %}">Contact</a>
+</div>
+
+<div class="gallery-container">
+
+    <div class="item">
+        <img src="https://images-porsche.imgix.net/-/media/D1554F444AEF4C96A92C2E88F3F20A94_1982732C3A4D4D3AAAB76486D51AD62C_CZ26W10OX0001-911-turbo-s-side?w=2560&h=1440&q=45&crop=faces%2Centropy%2Cedges&auto=format" alt="">
+        <p>Porsche</p>
+    </div>
+
+    <div class="item">
+        <img src="https://s1.dmcdn.net/v/X8x2k1d1Y5yXSrLNX/x1080" alt="">
+        <p>Audi</p>
+    </div>
+
+    <div class="item">
+        <img src="https://mclaren.scene7.com/is/image/mclaren/MSO-Heritage-1920x1080:crop-16x9?wid=1920&hei=1080" alt="">
+        <p>McLaren</p>
+    </div>
+
+</div>
+
+</body>
+</html>
